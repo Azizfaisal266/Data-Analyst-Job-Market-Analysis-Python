@@ -20,38 +20,55 @@ The analysis focuses on understanding salary trends, identifying the most in-dem
 - **Pandas** – Data manipulation and analysis.
 - **Matplotlib** – Data visualization.
 - **Seaborn** – Statistical data visualization.
-- **Jupyter Notebook** – Interactive analysis.
+- **Google Colab Notebook** – Interactive analysis.
 
-## Analysis & Key Questions
-
-1. What is the salary distribution for Data Analyst and Senior Data Analyst roles?
-2. What are the most in-demand skills for each role?
-3. Which skills offer the highest median salaries?
-4. How do skill requirements differ between Data Analyst and Senior Data Analyst positions?
-5. Is there a relationship between the number of required skills and median salaries?
-
-## Project Structure
+## Repository Structure
 
 ```text
 Data-Analyst-Job-Market-Analysis-Python/
 │
 ├── notebooks/
 │   ├── EDA.ipynb
-│   ├── Job_Demand.ipynb
-│    ├── images/
+│   └── Job_Demand.ipynb
+│
+├── images/
 │   ├── Skillpercent/
 │   ├── SkillsvsSalaryforDA/
 │   ├── SkillsvsSalaryforSDA/
 │   ├── TopskillsforDA/
 │   ├── TopskillsforSDA/
 │   ├── Disof_MedSalaryDA/
-│   └── Disof_MedSalarySDA
-
+│   └── Disof_MedSalarySDA/
 │
 ├── README.md
-│
 └── requirements.txt
 ```
+
+## Analysis & Visualizations
+
+### 1. Exploratory Data Analysis (EDA)
+
+Explore the dataset, understand its structure, examine missing values, and analyze salary distributions.
+
+### 2. Skills Demand Analysis
+
+Identify and compare the most in-demand skills for Data Analyst and Senior Data Analyst roles.
+
+### 3. Top-Paying Skills Analysis
+
+Explore the skills associated with the highest median salaries for both positions.
+
+### 4. Skills vs. Salary Analysis
+
+Investigate the relationship between the number of required skills and median salaries.
+
+## Key Questions
+
+1. What are the salary distributions for Data Analyst and Senior Data Analyst roles?
+2. What are the most in-demand skills for each role?
+3. Which skills offer the highest median salaries?
+4. How do skill requirements differ between the two positions?
+5. Is there a relationship between the number of required skills and median salaries?
 
 ## Conclusion
 
