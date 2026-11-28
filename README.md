@@ -16,11 +16,12 @@ The analysis focuses on understanding salary trends, identifying the most in-dem
 
 ## Tools & Technologies
 
-- **Python**
+- **Python** – Programming language.
 - **Pandas** – Data manipulation and analysis.
+- **NumPy** – Numerical computing.
 - **Matplotlib** – Data visualization.
 - **Seaborn** – Statistical data visualization.
-- **Google Colab Notebook** – Interactive analysis.
+- **Jupyter Notebook** – Interactive analysis.
 
 ## Repository Structure
 
@@ -48,19 +49,47 @@ Data-Analyst-Job-Market-Analysis-Python/
 
 ### 1. Exploratory Data Analysis (EDA)
 
-Explore the dataset, understand its structure, examine missing values, and analyze salary distributions.
+Explore the dataset, understand its structure, examine missing values, and investigate salary distributions.
+
+**Notebook:** [EDA.ipynb](notebooks/EDA.ipynb)
 
 ### 2. Skills Demand Analysis
 
-Identify and compare the most in-demand skills for Data Analyst and Senior Data Analyst roles.
+Identify and compare the most in-demand skills for Data Analyst and Senior Data Analyst positions.
 
-### 3. Top-Paying Skills Analysis
+**Visualizations:**
+- Skill demand percentages.
 
-Explore the skills associated with the highest median salaries for both positions.
+### 3. Skills vs. Salary Analysis
 
-### 4. Skills vs. Salary Analysis
+Investigate the relationship between the number of required skills and median yearly salaries.
 
-Investigate the relationship between the number of required skills and median salaries.
+**Visualizations:**
+- Skills vs. Salary for Data Analysts.
+- Skills vs. Salary for Senior Data Analysts.
+
+### 4. Top-Paying Skills Analysis
+
+Identify the highest-paying skills based on median yearly salaries for both positions.
+
+**Visualizations:**
+- Top-paying skills for Data Analysts.
+- Top-paying skills for Senior Data Analysts.
+- **Notebook:** [EDA.ipynb](notebooks/EDA.ipynb)
+
+### 5. Median Salary Distribution
+
+Explore and compare the distribution of median yearly salaries across both job roles.
+
+**Visualizations:**
+- Median salary distribution for Data Analysts.
+- Median salary distribution for Senior Data Analysts.
+
+### 6. Job Demand Analysis
+
+Analyze the demand for Data Analyst and Senior Data Analyst roles and explore the skills required in the US job market.
+
+**Notebook:** [Job_Demand.ipynb](notebooks/Job_Demand.ipynb)
 
 ## Key Questions
 
@@ -72,4 +101,4 @@ Investigate the relationship between the number of required skills and median sa
 
 ## Conclusion
 
-This project provides insights into the US data analytics job market by examining salary trends and skill requirements across Data Analyst and Senior Data Analyst positions. It highlights the skills that are most in demand and those associated with higher salaries.
+This project provides insights into the US data analytics job market by examining salary trends, skill demand, and salary differences across Data Analyst and Senior Data Analyst positions. It highlights the skills that are most in demand and those associated with higher salaries.
