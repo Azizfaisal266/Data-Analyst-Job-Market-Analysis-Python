@@ -124,13 +124,14 @@ Analyze the demand for Data Analyst and Senior Data Analyst roles and explore th
 5. Is there a relationship between the number of required skills and median salaries?
    ### Business Insights
 
-1. **SQL Dominates Skill Demand:** SQL is the most requested skill for both Data Analyst and Senior Data Analyst roles, highlighting its importance as a core technical skill across both career levels.
+1. **SQL Dominates Skill Demand:** SQL is the most Likelihood requested skill for both Data Analyst and Senior Data Analyst roles, highlighting its importance as a core technical skill across both career levels.
 
 2. **Similar Python and Tableau Demand in December:** In December, Python and Tableau show the same job-posting percentage within each role, indicating similar demand for these two skills at the end of the year.
 
-3. **SAS Has the Lowest Demand:** SAS is the least requested skill in both Data Analyst and Senior Data Analyst job postings among the skills analyzed.
+3. **SAS Has the Lowest Demand:** SAS is the lowest Likelihood requested skill in both Data Analyst and Senior Data Analyst job postings among the skills analyzed.
 
 4. **January Shows the Highest Demand:** January records the highest demand for both job postings and skills during the first quarter, suggesting a strong start to the year for data analytics hiring.
+5.**Salary Growth with Seniority:** Senior Data Analysts earn a higher median annual salary ($110K) than Data Analysts ($90K) in the United States, representing a 22.2% salary increase. This highlights the financial benefits of career progression and developing advanced data analytics skills and experience.
 
 ### Business Implications
 
