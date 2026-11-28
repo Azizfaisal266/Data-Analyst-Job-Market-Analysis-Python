@@ -33,13 +33,13 @@ Data-Analyst-Job-Market-Analysis-Python/
 │   └── Job_Demand.ipynb
 │
 ├── images/
-│   ├── Skillpercent/
-│   ├── SkillsvsSalaryforDA/
-│   ├── SkillsvsSalaryforSDA/
-│   ├── TopskillsforDA/
-│   ├── TopskillsforSDA/
-│   ├── Disof_MedSalaryDA/
-│   └── Disof_MedSalarySDA/
+│   ├── Skillpercent/Skillpercent.png
+│   ├── SkillsvsSalaryforDA/SkillsvsSalaryforDA.png
+│   ├── SkillsvsSalaryforSDA/SkillsvsSalaryforSDA.png
+│   ├── TopskillsforDA/TopskillsforDA.png
+│   ├── TopskillsforSDA/TopskillsforSDA.png
+│   ├── Disof_MedSalaryDA/Disof_MedSalaryDA.png
+│   └── Disof_MedSalarySDA/Disof_MedSalarySDA.png
 │
 ├── README.md
 └── requirements.txt
