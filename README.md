@@ -26,33 +26,39 @@ The analysis focuses on understanding salary trends, identifying the most in-dem
 ## Repository Structure
 
 ```text
+
 Data-Analyst-Job-Market-Analysis-Python/
 │
 ├── notebooks/
 │   ├── EDA.ipynb
-│   └── Job_Demand.ipynb
-│
-├──├── images/                  
-│   ├── Skillpercent/
-│   │   └── Skillpercent.png
-│   ├── SkillsvsSalaryforDA/
-│   │   └── SkillsvsSalaryforDA.png
-│   ├── SkillsvsSalaryforSDA/
-│   │   └── SkillsvsSalaryforSDA.png
-│   ├── TopskillsforDA/
-│   │   └── TopskillsforDA.png
-│   ├── TopskillsforSDA/
-│   │   └── TopskillsforSDA.png
-│   ├── Disof_MedSalaryDA/
-│   │   └── Disof_MedSalaryDA.png
-│   └── Disof_MedSalarySDA/
-│       └── Disof_MedSalarySDA.png
+│   ├── Job_Demand.ipynb
+│   │
+│   └── images/
+│       ├── Skillpercent/
+│       │   └── Skillpercent.png
+│       │
+│       ├── SkillsvsSalaryforDA/
+│       │   └── SkillsvsSalaryforDA.png
+│       │
+│       ├── SkillsvsSalaryforSDA/
+│       │   └── SkillsvsSalaryforSDA.png
+│       │
+│       ├── TopskillsforDA/
+│       │   └── TopskillsforDA.png
+│       │
+│       ├── TopskillsforSDA/
+│       │   └── TopskillsforSDA.png
+│       │
+│       ├── Disof_MedSalaryDA/
+│       │   └── Disof_MedSalaryDA.png
+│       │
+│       └── Disof_MedSalarySDA/
+│           └── Disof_MedSalarySDA.png
 │
 ├── README.md
-└── requirements.txt
 │
-├── README.md
 └── requirements.txt
+
 ```
 
 ## Analysis & Visualizations
@@ -116,9 +122,22 @@ Analyze the demand for Data Analyst and Senior Data Analyst roles and explore th
 3. Which skills offer the highest median salaries?
 4. How do skill requirements differ between the two positions?
 5. Is there a relationship between the number of required skills and median salaries?
-   ###Business Insights
-   In December, Python and Tableau show the same job-posting percentage within both Data Analyst and Senior Data Analyst roles, indicating similar demand for these two skills at the end of the year
-   
+   ### Business Insights
+
+1. **SQL Dominates Skill Demand:** SQL is the most requested skill for both Data Analyst and Senior Data Analyst roles, highlighting its importance as a core technical skill across both career levels.
+
+2. **Similar Python and Tableau Demand in December:** In December, Python and Tableau show the same job-posting percentage within each role, indicating similar demand for these two skills at the end of the year.
+
+3. **SAS Has the Lowest Demand:** SAS is the least requested skill in both Data Analyst and Senior Data Analyst job postings among the skills analyzed.
+
+4. **January Shows the Highest Demand:** January records the highest demand for both job postings and skills during the first quarter, suggesting a strong start to the year for data analytics hiring.
+
+### Business Implications
+
+- Job seekers should prioritize SQL when preparing for either role.
+- Python and Tableau are relevant skills across both career levels.
+- SAS may be a lower priority compared with the other analyzed skills.
+- Job seekers may benefit from preparing their applications and technical skills before January, when hiring activity is strongest.
    
 
 ## Conclusion
