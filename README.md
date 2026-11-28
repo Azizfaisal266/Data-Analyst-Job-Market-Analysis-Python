@@ -79,7 +79,7 @@ Investigate the relationship between the number of required skills and median ye
 - Skills vs. Salary for Data Analysts.
 - ![SkillvsSalary](notebooks/images/SkillsvsSalaryforDA.png)
 - Skills vs. Salary for Senior Data Analysts.
-- [SkillvsSalary](notebooks/images/SkillsvsSalaryforSDA.png)
+- ![SkillvsSalary](notebooks/images/SkillsvsSalaryforSDA.png)
 
 ### 4. Top-Paying Skills Analysis
 
@@ -97,7 +97,9 @@ Explore and compare the distribution of median yearly salaries across both job r
 
 **Visualizations:**
 - Median salary distribution for Data Analysts.
+- ![MedianSalaries](notebooks/images/Disof_MedSalaryDA.png)
 - Median salary distribution for Senior Data Analysts.
+  ![MedianSalaries](notebooks/images/Disof_MedSalarySDA.png)
 
 ### 6. Job Demand Analysis
 
