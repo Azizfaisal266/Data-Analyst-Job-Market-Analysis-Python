@@ -32,14 +32,24 @@ Data-Analyst-Job-Market-Analysis-Python/
 │   ├── EDA.ipynb
 │   └── Job_Demand.ipynb
 │
-├── images/
-│   ├── Skillpercent/Skillpercent.png
-│   ├── SkillsvsSalaryforDA/SkillsvsSalaryforDA.png
-│   ├── SkillsvsSalaryforSDA/SkillsvsSalaryforSDA.png
-│   ├── TopskillsforDA/TopskillsforDA.png
-│   ├── TopskillsforSDA/TopskillsforSDA.png
-│   ├── Disof_MedSalaryDA/Disof_MedSalaryDA.png
-│   └── Disof_MedSalarySDA/Disof_MedSalarySDA.png
+├──├── images/                  
+│   ├── Skillpercent/
+│   │   └── Skillpercent.png
+│   ├── SkillsvsSalaryforDA/
+│   │   └── SkillsvsSalaryforDA.png
+│   ├── SkillsvsSalaryforSDA/
+│   │   └── SkillsvsSalaryforSDA.png
+│   ├── TopskillsforDA/
+│   │   └── TopskillsforDA.png
+│   ├── TopskillsforSDA/
+│   │   └── TopskillsforSDA.png
+│   ├── Disof_MedSalaryDA/
+│   │   └── Disof_MedSalaryDA.png
+│   └── Disof_MedSalarySDA/
+│       └── Disof_MedSalarySDA.png
+│
+├── README.md
+└── requirements.txt
 │
 ├── README.md
 └── requirements.txt
@@ -59,7 +69,6 @@ Identify and compare the most in-demand skills for Data Analyst and Senior Data 
 
 **Visualizations:**
 - Skill demand percentages.
-- notebooks/images/Skillpercent.png
 
 ### 3. Skills vs. Salary Analysis
 
