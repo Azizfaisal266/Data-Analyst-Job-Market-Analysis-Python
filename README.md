@@ -116,6 +116,10 @@ Analyze the demand for Data Analyst and Senior Data Analyst roles and explore th
 3. Which skills offer the highest median salaries?
 4. How do skill requirements differ between the two positions?
 5. Is there a relationship between the number of required skills and median salaries?
+   ###Business Insights
+   In December, Python and Tableau show the same job-posting percentage within both Data Analyst and Senior Data Analyst roles, indicating similar demand for these two skills at the end of the year
+   
+   
 
 ## Conclusion
 
