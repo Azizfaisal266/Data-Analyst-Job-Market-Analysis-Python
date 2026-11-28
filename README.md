@@ -38,19 +38,14 @@ Data-Analyst-Job-Market-Analysis-Python/
 ├── notebooks/
 │   ├── EDA.ipynb
 │   ├── Job_Demand.ipynb
-│
-├── images/
-│   
-/
+│    ├── images/
 │   ├── Skillpercent/
-│   └── SkillsvsSalaryforDA/
-       SkillsvsSalaryforSDA/
-         TopskillsforDA/
-        TopskillsforSDA/
-       Disof_MedSalaryDA/
-       Disof_MedSalarySDA/
-
-
+│   ├── SkillsvsSalaryforDA/
+│   ├── SkillsvsSalaryforSDA/
+│   ├── TopskillsforDA/
+│   ├── TopskillsforSDA/
+│   ├── Disof_MedSalaryDA/
+│   └── Disof_MedSalarySDA
 
 │
 ├── README.md
