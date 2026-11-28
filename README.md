@@ -81,14 +81,16 @@ Investigate the relationship between the number of required skills and median ye
 - Skills vs. Salary for Senior Data Analysts.
 - ![SkillvsSalary](notebooks/images/SkillsvsSalaryforSDA.png)
 
-### 4. Top-Paying Skills Analysis
+### 4. Top- 5 Skills Analysis per month in both roles 
 
-Identify the highest-paying skills based on median yearly salaries for both positions.
+Identify the highest 5 skills Trends based Monthly analysis .
 
 **Visualizations:**
-- Top-paying skills for Data Analysts.
-- Top-paying skills for Senior Data Analysts.
-- **Notebook:** [EDA.ipynb](notebooks/EDA.ipynb)
+- Top-skills for Data Analysts.
+- ![Topskills](notebooks/images/TopskillsforDA.png)
+- Top skills for Senior Data Analysts.
+- ![Topskills](notebooks/images/TopskillsforSDA.png)
+
 
 ### 5. Median Salary Distribution
 
