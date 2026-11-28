@@ -59,6 +59,7 @@ Identify and compare the most in-demand skills for Data Analyst and Senior Data 
 
 **Visualizations:**
 - Skill demand percentages.
+- [EDA.ipynb](notebooks/EDA.ipynb)
 
 ### 3. Skills vs. Salary Analysis
 
@@ -80,6 +81,7 @@ Identify the highest-paying skills based on median yearly salaries for both posi
 ### 5. Median Salary Distribution
 
 Explore and compare the distribution of median yearly salaries across both job roles.
+
 
 **Visualizations:**
 - Median salary distribution for Data Analysts.
