@@ -69,6 +69,8 @@ Identify and compare the most in-demand skills for Data Analyst and Senior Data 
 
 **Visualizations:**
 - Skill demand percentages.
+- image:Data-Analyst-Job-Market-Analysis-Python/notebooks/images
+/Skillpercent.png
 
 ### 3. Skills vs. Salary Analysis
 
