@@ -21,7 +21,7 @@ The analysis focuses on understanding salary trends, identifying the most in-dem
 - **NumPy** – Numerical computing.
 - **Matplotlib** – Data visualization.
 - **Seaborn** – Statistical data visualization.
-- **Jupyter Notebook** – Interactive analysis.
+-  **Google Colab** – Interactive analysis.
 
 ## Repository Structure
 
