@@ -131,6 +131,7 @@ Analyze the demand for Data Analyst and Senior Data Analyst roles and explore th
 3. **SAS Has the Lowest Demand:** SAS is the lowest Likelihood requested skill in both Data Analyst and Senior Data Analyst job postings among the skills analyzed.
 
 4. **January Shows the Highest Demand:** January records the highest demand for both job postings and skills during the first quarter, suggesting a strong start to the year for data analytics hiring.
+
 5.**Salary Growth with Seniority:** Senior Data Analysts earn a higher median annual salary ($110K) than Data Analysts ($90K) in the United States, representing a 22.2% salary increase. This highlights the financial benefits of career progression and developing advanced data analytics skills and experience.
 
 ### Business Implications
